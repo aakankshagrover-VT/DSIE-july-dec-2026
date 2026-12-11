@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "@taskboard/design-tokens/tokens.css";
+@import "../../../packages/design-system/styles.css";
+
+@utility focus-ring {
+  &:focus-visible {
+    outline: 3px solid var(--tb-color-brand);
+    outline-offset: 3px;
+  }
+}
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: var(--tb-color-text);
+  background: #f8fafc;
+}
+body {
+  margin: 0;
+}

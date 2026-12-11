@@ -1,0 +1,14 @@
+{
+  "name": "taskboard-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev:react": "pnpm --filter react-dashboard dev",
+    "dev:svelte": "pnpm --filter svelte-widgets dev",
+    "typecheck": "pnpm -r typecheck",
+    "security:audit": "pnpm audit --audit-level=high",
+    "release:check": "pnpm typecheck && pnpm security:audit"
+  },
+  "devDependencies": { "typescript": "^5.7.3" }
+}

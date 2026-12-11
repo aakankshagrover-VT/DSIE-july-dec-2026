@@ -1,0 +1,12 @@
+:root {
+  --tb-color-brand: #2563eb;
+  --tb-color-text: #172033;
+  --tb-color-muted: #64748b;
+  --tb-color-surface: #ffffff;
+  --tb-color-border: #e2e8f0;
+  --tb-radius-card: 14px;
+  --tb-space-1: 4px;
+  --tb-space-2: 8px;
+  --tb-space-3: 12px;
+  --tb-space-4: 16px;
+}

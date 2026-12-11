@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/datatable.tsx","./src/components/errorboundary.tsx","./src/components/errordemo.tsx","./src/components/protectedroute.tsx","./src/lib/api.ts","./src/pages/dashboard.tsx","./src/pages/login.tsx"],"version":"5.9.3"}

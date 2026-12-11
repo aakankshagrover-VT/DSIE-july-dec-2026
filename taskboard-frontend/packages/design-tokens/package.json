@@ -1,0 +1,1 @@
+{"name":"@taskboard/design-tokens","version":"1.0.0","type":"module","main":"./src/tokens.css","exports":{"./tokens.css":"./src/tokens.css"}}

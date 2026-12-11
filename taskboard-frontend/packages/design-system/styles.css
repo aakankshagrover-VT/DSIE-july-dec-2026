@@ -1,0 +1,65 @@
+@theme {
+  /* Brand colors */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+
+  /* Semantic colors */
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+
+  /* Design tokens */
+  --radius-panel: 0.875rem;
+  --shadow-panel: 0 2px 8px rgb(15 23 42 / 0.06);
+
+  /* Typography */
+  --font-display: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Shared custom utilities */
+
+@utility focus-ring {
+  &:focus-visible {
+    outline: 3px solid var(--color-brand-600);
+    outline-offset: 3px;
+  }
+}
+
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility content-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
+}
+
+/* Shared component styles */
+
+@layer components {
+  .ui-panel {
+    @apply rounded-panel border border-slate-200 bg-white shadow-panel;
+  }
+
+  .ui-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg
+      bg-brand-600 px-4 py-2 font-medium text-white
+      transition-colors hover:bg-brand-700
+      disabled:cursor-not-allowed disabled:opacity-50
+      focus-ring;
+  }
+
+  .ui-input {
+    @apply w-full rounded-lg border border-slate-300 bg-white
+      px-3 py-2 text-slate-900
+      focus-visible:border-brand-600 focus-visible:outline-2
+      focus-visible:outline-brand-600
+      aria-invalid:border-danger;
+  }
+}
